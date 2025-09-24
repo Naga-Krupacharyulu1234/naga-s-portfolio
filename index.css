@@ -1,0 +1,94 @@
+/* General Reset */
+* {
+    margin: 1;
+    padding: 1;
+    box-sizing: border-box;
+}
+
+/* Header */
+header {
+    background: #832b83;
+    padding: 15px;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    height: 70vh;
+    background: linear-gradient(to right, #6a5acd, #00bfff);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* About Section */
+#about {
+    padding: 40px;
+    text-align: center;
+}
+
+.about-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 20px;
+    border: 3px solid #6a5acd;
+}
+
+/* Projects Section */
+#projects {
+    padding: 40px;
+    background: #f9f9f9;
+}
+
+.project-card {
+    background: white;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+/* Animations */
+.animate-text {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s ease-in-out;
+}
+
+.animate-card {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: all 0.6s ease-in-out;
+}
+
+.animate-text.show, .animate-card.show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+}ko
